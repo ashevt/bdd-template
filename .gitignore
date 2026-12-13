@@ -1,21 +1,4 @@
-# Machine-local settings and credentials
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-.claude/settings.local.json
+/var/
+/bin/
 .DS_Store
-
-# Local environments and caches
-.venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.ruff_cache/
-node_modules/
-
-# Never commit raw intake, customer data or local evidence by default
-/private/
-/control_center/00_inbox/*
-!/control_center/00_inbox/AGENTS.md
+.idea

@@ -1,8 +1,5 @@
-# Accepted behavior
+# Behavior contract
 
-This file starts empty. Add the first accepted rule under a descriptive heading.
-Use a stable ID such as `P1.` at the start of a line, then one observable promise.
-Keep the ID when the rule changes. Never reuse an old ID for another meaning.
-Record the reason and the old meaning in [decisions](decisions/AGENTS.md).
+These are the accepted product requirements, guided by `product.md`. Executable scenarios in `specs/` interpret them. Proposed features remain separate until their behavior is agreed and incorporated into this contract.
 
-Keep proposals in [features](features/AGENTS.md). The [example contract](../examples/echo/docs/behavior.md) belongs to the tutorial.
+Read `feature_clause_writing.md` when adding or revising a clause.
