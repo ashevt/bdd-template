@@ -11,7 +11,7 @@ class EchoHeard(NamedTuple):
 def clap(history: list[EchoHeard], metres: int) -> float | str:
     if metres <= 0:
         return "Move away from the wall"
-    seconds = metres / 340
+    seconds = 2 * metres / 340
     history.append(EchoHeard(metres, seconds))
     return seconds
 
