@@ -1,7 +1,6 @@
 """Exercise the public lesson operations with fixed, independently chosen answers."""
 
 from behave import given, then, when
-
 from lesson import EchoHeard, clap, reopen
 
 
